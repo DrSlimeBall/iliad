@@ -1,0 +1,13 @@
+{
+  "itemGroup.iliadmod": "Example Mod Tab",
+  "block.iliadmod.mithril_ore": "Mithril Ore",
+  "item.iliadmod.red_book": "Red Book",
+
+  "iliadmod.configuration.title": "Iliad_mod Configs",
+  "iliadmod.configuration.section.iliadmod.common.toml": "Iliad_mod Configs",
+  "iliadmod.configuration.section.iliadmod.common.toml.title": "Iliad_mod Configs",
+  "iliadmod.configuration.items": "Item List",
+  "iliadmod.configuration.logDirtBlock": "Log Dirt Block",
+  "iliadmod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "iliadmod.configuration.magicNumber": "Magic Number"
+}

@@ -1,0 +1,7 @@
+{
+  "variants" : {
+    "" : {
+      "model" : "iliadmod:block/mithril_ore"
+    }
+  }
+}

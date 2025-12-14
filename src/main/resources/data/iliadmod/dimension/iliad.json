@@ -1,0 +1,29 @@
+{
+  "type": "iliadmod:iliad_type",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:overworld",
+    "biome_source": {
+      "type": "iliadmod:map_biome_source",
+      "map": "iliadmod:map",
+      "scale": 128,
+      "anchor_px": 1996,
+      "anchor_pz": 1795,
+
+      "warp_scale": 0.0,
+      "warp_strength": 280.0,
+
+      "blend_radius": 28,
+      "blend_noise_scale": 90.0,
+
+      "biomes": [
+        "minecraft:plains",
+        "minecraft:forest",
+        "minecraft:stony_peaks",
+        "minecraft:ocean",
+        "minecraft:badlands"
+      ],
+      "fallback": "minecraft:mushroom_fields"
+    }
+  }
+}
